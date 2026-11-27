@@ -104,6 +104,7 @@
         <li><a href="#expertise" data-i18n="nav.expertise">Expertise</a></li>
         <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
         <li><a href="#certifications" data-i18n="nav.certs">Certifications</a></li>
+        <li><a href="#skills" data-i18n="nav.skills">Skills &amp; languages</a></li>
         <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
       </ul>
 
@@ -408,51 +409,53 @@
     </section>
 
     <!-- ============================ CERTIFICATIONS & SKILLS ============================ -->
-    <section class="section" id="certifications" aria-labelledby="certs-title">
+    <section class="section" aria-labelledby="certs-title">
       <div class="container">
-        <header class="section-head reveal">
-          <p class="kicker">04 · <span data-i18n="nav.certs">Certifications</span></p>
-          <h2 id="certs-title" data-i18n="cert.title">Certifications &amp; skills</h2>
-        </header>
+        <div id="certifications">
+          <header class="section-head reveal">
+            <p class="kicker">04 · <span data-i18n="nav.certs">Certifications</span></p>
+            <h2 id="certs-title" data-i18n="cert.title">Certifications &amp; skills</h2>
+          </header>
 
-        <div class="cert-groups">
-          <section class="cert-group reveal" aria-labelledby="cg-sf">
-            <h3 id="cg-sf">Salesforce</h3>
-            <ul class="certs">
-              <li class="cert"><span class="cert-name">Platform Developer</span><span class="cert-meta"><span data-i18n="cert.issued">Issued</span> Nov 2026 · ID 8326461</span></li>
-              <li class="cert"><span class="cert-name">Agentforce Specialist</span><span class="cert-meta"><span data-i18n="cert.issued">Issued</span> Jul 2026</span></li>
-              <li class="cert"><span class="cert-name">Platform App Builder</span><span class="cert-meta"><span data-i18n="cert.issued">Issued</span> Feb 2025 · ID 5733790</span></li>
-              <li class="cert cert-next"><span class="cert-name">Platform Administrator</span><span class="cert-meta" data-i18n="cert.inprogress">In progress</span></li>
-            </ul>
-          </section>
-          <section class="cert-group reveal" aria-labelledby="cg-aws">
-            <h3 id="cg-aws">Amazon Web Services</h3>
-            <ul class="certs">
-              <li class="cert"><span class="cert-name">Amazon Connect Communications Specialist</span><span class="cert-meta"><span data-i18n="cert.issued">Issued</span> Jun 2025</span></li>
-            </ul>
-          </section>
-          <section class="cert-group reveal" aria-labelledby="cg-gc">
-            <h3 id="cg-gc">Genesys</h3>
-            <ul class="certs">
-              <li class="cert"><span class="cert-name">Genesys Cloud CX: Developer</span><span class="cert-meta"><span data-i18n="cert.issued">Issued</span> Mar 2025 · <span data-i18n="cert.valid">valid to</span> Mar 2027</span></li>
-              <li class="cert cert-expired"><span class="cert-name">Genesys Cloud CX: Professional</span><span class="cert-meta"><span data-i18n="cert.issued">Issued</span> Apr 2024 · <span data-i18n="cert.expired">expired</span> Apr 2026</span></li>
-            </ul>
-          </section>
-          <section class="cert-group reveal" aria-labelledby="cg-other">
-            <h3 id="cg-other" data-i18n="cert.other">Other</h3>
-            <ul class="certs">
-              <li class="cert"><span class="cert-name">Reinvention with Agentic AI</span><span class="cert-meta">Accenture · Apr 2026</span></li>
-              <li class="cert"><span class="cert-name">JavaScript &amp; Web Automation with WebdriverIO</span><span class="cert-meta">TDL School · Jul 2022</span></li>
-            </ul>
-          </section>
+          <div class="cert-groups">
+            <section class="cert-group reveal" aria-labelledby="cg-sf">
+              <h3 id="cg-sf">Salesforce</h3>
+              <ul class="certs">
+                <li class="cert"><span class="cert-name">Platform Developer</span><span class="cert-meta"><span data-i18n="cert.issued">Issued</span> Nov 2026 · ID 8326461</span></li>
+                <li class="cert"><span class="cert-name">Agentforce Specialist</span><span class="cert-meta"><span data-i18n="cert.issued">Issued</span> Jul 2026</span></li>
+                <li class="cert"><span class="cert-name">Platform App Builder</span><span class="cert-meta"><span data-i18n="cert.issued">Issued</span> Feb 2025 · ID 5733790</span></li>
+                <li class="cert cert-next"><span class="cert-name">Platform Administrator</span><span class="cert-meta" data-i18n="cert.inprogress">In progress</span></li>
+              </ul>
+            </section>
+            <section class="cert-group reveal" aria-labelledby="cg-aws">
+              <h3 id="cg-aws">Amazon Web Services</h3>
+              <ul class="certs">
+                <li class="cert"><span class="cert-name">Amazon Connect Communications Specialist</span><span class="cert-meta"><span data-i18n="cert.issued">Issued</span> Jun 2025</span></li>
+              </ul>
+            </section>
+            <section class="cert-group reveal" aria-labelledby="cg-gc">
+              <h3 id="cg-gc">Genesys</h3>
+              <ul class="certs">
+                <li class="cert"><span class="cert-name">Genesys Cloud CX: Developer</span><span class="cert-meta"><span data-i18n="cert.issued">Issued</span> Mar 2025 · <span data-i18n="cert.valid">valid to</span> Mar 2027</span></li>
+                <li class="cert cert-expired"><span class="cert-name">Genesys Cloud CX: Professional</span><span class="cert-meta"><span data-i18n="cert.issued">Issued</span> Apr 2024 · <span data-i18n="cert.expired">expired</span> Apr 2026</span></li>
+              </ul>
+            </section>
+            <section class="cert-group reveal" aria-labelledby="cg-other">
+              <h3 id="cg-other" data-i18n="cert.other">Other</h3>
+              <ul class="certs">
+                <li class="cert"><span class="cert-name">Reinvention with Agentic AI</span><span class="cert-meta">Accenture · Apr 2026</span></li>
+                <li class="cert"><span class="cert-name">JavaScript &amp; Web Automation with WebdriverIO</span><span class="cert-meta">TDL School · Jul 2022</span></li>
+              </ul>
+            </section>
+          </div>
+
+          <p class="cert-links reveal">
+            <a href="https://www.linkedin.com/in/edgars-dudins/details/certifications/" target="_blank" rel="noopener" data-i18n="cert.verify">Verify on LinkedIn</a>
+            <a href="https://www.salesforce.com/trailblazer/edgars-dudins" target="_blank" rel="me noopener" data-i18n="cert.trailblazer">Trailblazer profile</a>
+          </p>
         </div>
 
-        <p class="cert-links reveal">
-          <a href="https://www.linkedin.com/in/edgars-dudins/details/certifications/" target="_blank" rel="noopener" data-i18n="cert.verify">Verify on LinkedIn</a>
-          <a href="https://www.salesforce.com/trailblazer/edgars-dudins" target="_blank" rel="me noopener" data-i18n="cert.trailblazer">Trailblazer profile</a>
-        </p>
-
-        <div class="skills reveal">
+        <div class="skills reveal" id="skills">
           <div class="skill-group">
             <h3 data-i18n="sk.crm">CRM &amp; Salesforce</h3>
             <ul class="chips"><li>Apex</li><li>Apex Triggers</li><li>SOQL</li><li>Lightning Web Components</li><li>Visualforce</li><li>Process Automation</li><li>Data Modeling &amp; Management</li><li>Service Cloud</li><li>Unit Testing &amp; Debugging</li></ul>

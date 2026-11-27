@@ -23,6 +23,7 @@ export const lv = {
   'nav.expertise': 'Kompetences',
   'nav.experience': 'Pieredze',
   'nav.certs': 'Sertifikāti',
+  'nav.skills': 'Prasmes un valodas',
   'nav.contact': 'Kontakti',
 
   'hero.eyebrow': 'Vecākais lietojumprogrammu izstrādes analītiķis · Accenture',

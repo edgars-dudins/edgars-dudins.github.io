@@ -161,7 +161,7 @@ function initNav() {
     menu.addEventListener('toggle', (e) => toggle.setAttribute('aria-expanded', String(e.newState === 'open')));
     // Close the mobile sheet after choosing a link
     menu.addEventListener('click', (e) => { if (e.target.closest('a') && menu.matches(':popover-open')) menu.hidePopover(); });
-    matchMedia('(width >= 56rem)').addEventListener('change', (e) => { if (e.matches && menu.matches(':popover-open')) menu.hidePopover(); });
+    matchMedia('(width >= 68rem)').addEventListener('change', (e) => { if (e.matches && menu.matches(':popover-open')) menu.hidePopover(); });
   } else {
     // Minimal fallback for browsers without the Popover API
     menu.classList.add('no-popover');

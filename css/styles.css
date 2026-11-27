@@ -324,7 +324,7 @@
     }
   }
 
-  @media (width >= 56rem) {
+  @media (width >= 68rem) {
     .nav-toggle { display: none; }
     /* Author styles beat the UA [popover] rules, so the list renders inline on desktop */
     .nav-menu {
@@ -347,7 +347,7 @@
     }
   }
   /* Fallback for browsers without the Popover API (main.js adds .no-popover) */
-  @media (width < 56rem) {
+  @media (width < 68rem) {
     .nav-menu.no-popover { position: fixed; display: none; }
     .nav-menu.no-popover.is-open { display: grid; gap: 0.15rem; z-index: 70; }
   }
